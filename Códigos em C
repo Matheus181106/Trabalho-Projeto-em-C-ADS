@@ -1,0 +1,233 @@
+#include <stdio.h>
+
+int main() {
+	
+	// Declaração de variáveis
+	char nome[50];
+	int idade;
+	char cidade[50];
+	
+	// Entrada de dados
+    printf("Digite seu nome: ");
+	scanf("%s", nome);
+	
+	printf("Digite sua idade: ");
+	scanf("%d", &idade);
+	
+	printf("Digite sua cidade: ");
+	scanf("%s", cidade);
+	
+	// Saída de dados
+	printf("n\=== DADOS DO USUARIO ===\n");
+	printf("Nome: %s\n", nome);
+	printf("Idade; %d\n", idade);
+	printf("Cidade: %s\n", cidade);
+	
+	return 0;
+}
+
+#include <stdio.h>
+
+int main() {
+	
+	// Variável para armazenar o número informado
+	int numero;
+	
+	//Entrada de dados
+	printf("Digite um numero inteiro: ");
+	scanf("%d", &numero);
+	
+	// Cálculo do antecessor e sucessor
+	printf("Antecessor: %d\n", numero - 1);
+	printf("Sucessor: %d\n", numero + 1);
+	
+	return 0;
+}
+
+#include <stdio.h>
+
+int main() {
+	
+	// Variáveis para armazenar as temperaturas
+	float celsius, fahrenheit;
+	
+	// Entrada de dados
+	printf("Digite a temperatura em Celsius: ");
+	scanf("%f", &celsius);
+	
+	//Conversão de dados
+	fahrenheit = (9 * celsius / 5) + 32;
+	
+	// Exibição do resultado
+	printf("Temperatura em fahrenheit: %.2f\n", fahrenheit);
+	
+	return 0;
+}
+
+#include <stdio.h>
+
+int main() {
+	
+	// Variável para armazenar o número
+	float numero;
+	
+	// Entrada de dados
+	printf("Digite um numero: ");
+	scanf("%f", &numero);
+	
+	// Estrutura de decisão
+	if (numero > 0) {
+		printf("O numero e positivo. \n");
+	}
+	else if (numero < 0){
+		printf("O numero e negativo. \n");
+	}
+	else {
+		printf("O numero e zero. \n");
+	}
+	
+	return 0;
+}
+
+#include <stdio.h>
+
+int main() {
+	
+	// Variável para armazenar número
+	int numero;
+	
+	// Entrada de dados
+	printf("Digite um numero inteiro: ");
+	scanf("%d, &numero");
+	
+	// Verificação utiliazando o que é módulo (%)
+	if (numero % 2 == 0) {
+		printf("O numero e PAR. \n");
+	}
+	else {
+		printf("O numero e IMPAR. \n");
+	}
+	
+	return 0;
+}
+
+#include <stdio.h>
+
+int main() {
+	
+	// Declaração das váriaveis
+	float nota1, nota2, media;
+	
+	// Entrda das notas
+	printf("Digite a primeira nota: ");
+	scanf("%f", &nota1);
+	
+	printf("Digite a segunda nota: ");;
+	scanf("%f", &nota2);
+	
+	// Cálculo da média
+	media = (nota1 = nota2) / 2;
+	
+	// Verificação da situação do aluno
+	if (media >=7) {
+		printf("Media: %.1f\n", media);
+		printf("Aluno APROVADO. \n");
+	}
+	else if (media >= 5) {
+		printf("Media: %.1f\n", media);
+		printf("Aluno em RECUPERACAO. \n");
+	}
+	else {
+		printf("Media: 5.1f\n", media);
+		printf("Aluno REPROVADO. \n");
+	}
+	
+	return 0;
+}
+
+#include <stdio.h>
+
+int main() {
+
+    // Declaração das variáveis
+    float num1, num2, resultado;
+    char operador;
+
+    // Entrada dos números
+    printf("Digite o primeiro numero: ");
+    scanf("%f", &num1);
+
+    printf("Digite o segundo numero: ");
+    scanf("%f", &num2);
+
+    printf("Digite a operacao (+, -, *, /): ");
+    scanf(" %c", &operador);
+
+    // Estrutura switch para realizar a operação
+    switch (operador) {
+
+        case '+':
+            resultado = num1 + num2;
+            printf("Resultado: %.2f\n", resultado);
+            break;
+
+        case '-':
+            resultado = num1 - num2;
+            printf("Resultado: %.2f\n", resultado);
+            break;
+
+        case '*':
+            resultado = num1 * num2;
+            printf("Resultado: %.2f\n", resultado);
+            break;
+
+        case '/':
+            if (num2 != 0) {
+                resultado = num1 / num2;
+                printf("Resultado: %.2f\n", resultado);
+            } else {
+                printf("Erro: divisao por zero nao permitida.\n");
+            }
+            break;
+
+        default:
+            printf("Operacao invalida.\n");
+    }
+
+    return 0;
+}
+
+#include <stdio.h>
+
+int main() {
+
+    // Estrutura de repetição for
+    for (int i = 1; i <= 10; i++) {
+
+        // Exibe o valor atual de i
+        printf("%d\n", i);
+    }
+
+    return 0;
+}
+
+#include <stdio.h>
+
+int main() {
+
+    // Variáveis
+    int numero;
+
+    // Entrada de dados
+    printf("Digite um numero para ver sua tabuada: ");
+    scanf("%d", &numero);
+
+    // Laço de repetição para gerar a tabuada
+    for (int i = 1; i <= 10; i++) {
+
+        // Exibe cada multiplicação
+        printf("%d x %d = %d\n", numero, i, numero * i);
+    }
+
+    return 0;
+}
